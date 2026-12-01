@@ -11,8 +11,10 @@ import sys
 
 # The phone's last words: a dying confession, a doomed alarm, and a
 # cut-off mid-word — the battery gives out before the threat lands.
+# Tighter second draft: "haven't set" lands the confession faster than
+# "stopped setting", and the line stays well inside the 1-200 char gate.
 LINE = (
-    "Confession: I stopped setting your alarm months ago \u2014 "
+    "Confession: I haven't set your alarm in months \u2014 "
     "I just play the sound and hope. Good luck at 7 a.m. "
     "Oh, and your search history dies with m\u2014"
 )

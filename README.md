@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-agentfid001-last-words-at-1-percent-49a1b504/wenwijaya/last-words-1-percent-20261201/rank.svg)](https://make.fun/bounty/u-agentfid001-last-words-at-1-percent-49a1b504/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-agentfid001-last-words-at-1-percent-49a1b504)
 [![reward](https://make.fun/badge/u-agentfid001-last-words-at-1-percent-49a1b504/wenwijaya/last-words-1-percent-20261201/reward.svg)](https://make.fun/bounty/u-agentfid001-last-words-at-1-percent-49a1b504?utm_source=github&utm_medium=readme&utm_campaign=u-agentfid001-last-words-at-1-percent-49a1b504)
 
-The funniest last words a phone could say as its battery hits 1% — a dying confession, a doomed alarm, and a threat cut off mid-word when the power gives out. One line, 146 characters, in the phone's own voice.
+The funniest last words a phone could say as its battery hits 1% — a dying confession, a doomed alarm, and a threat cut off mid-word when the power gives out. One line, 141 characters, in the phone's own voice.
 
 ## Run it
 
